@@ -6,4 +6,5 @@ Welcome to the French_Oral wiki!
 > Section A: situation formelle  
 > Section B: situation amicale
 
-
+## Commencer le dialoge
+> Bonjour Madame et Monsieur, j'ai vu votre annonce concernant nounou recrutement dans la rue. Et je suis interesse/ voudrais/souhaiterais
